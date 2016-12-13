@@ -41,3 +41,4 @@ util.fechar_imagem("Trabalho 2 - Imagem Normalizada")
 util.fechar_imagens()
 ```
 
+![](C:\Users\campa\Desktop\Vitória PDI\img trab 2)
