@@ -12,7 +12,6 @@ E nele utilizaremos duas bibliotecas: Numpy, para trabalhar com Arrays; OpenCV (
 -----Prova-----
 
 - Começaremos definindo o filtro passa baixa, passando como parâmetro o tamanho do filtro, a frequência de corte e o valor da ordem do filtro.
-Posteriormente o definiremos o passa alto, utilizando o passa baixa, apenas alterando o seu retorno.
 
 ```
 def filtro_passa_baixa_butterworth(tamanho, d0, n):
@@ -21,8 +20,11 @@ def filtro_passa_baixa_butterworth(tamanho, d0, n):
     d = np.sqrt((u - h / 2) ** 2 + (v - w / 2) ** 2)
 
     return 1 / (1 + d / d0 ** 2 * n)
+```
 
+- Posteriormente o definiremos o passa alto, utilizando o passa baixa, apenas alterando o seu retorno.
 
+```
 def filtro_passa_alta_butterworth(tamanho, d0, n):
     filtro = filtro_passa_baixa_butterworth(tamanho, d0, n)
 
