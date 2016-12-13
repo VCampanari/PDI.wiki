@@ -20,7 +20,7 @@ ESCALA_SATURACAO = 256
 ```
 
 - E definimos a normalização da escala, passando por parâmetro o valor inicial, a escala original e a escala normalizada.
-também definimos o tamanho do passo que terá a escala normalizada, transformando em um número inteiro de 8 bits (np.unit8) o resultado da divisão da escala original pela normalizada.
+também definimos o tamanho do passo que terá a escala normalizada, transformando em um número inteiro de 8 bits _(np.unit8)_ o resultado da divisão da escala original pela normalizada.
 Em seguida obtemos o passo,  resultado da divisão do valor inicial pelo tamanho do passo.
 Por fim temos o valor normalizado, resultado da multiplicação do passo pelo tamanho do passo.
 Tendo como saída o valor normalizado.
