@@ -8,8 +8,8 @@ util.exibir_imagem("Trabalho 2 - Imagem Original", imagem_original_bgr)
 util.fechar_imagem("Trabalho 2 - Imagem Original")
 ```
 
-- Convertemos a imagem de RGB para HSI através do (cv2.cvtColor), passando como parâmetro a imagem RGB e o comando de conversão. Sendo que temos que converter para o sistema de cores HSI para poder separar a cromaticidade (matiz e saturação) da luminância (intensidade).
-E separamos as bandas HSI (cv2.split), passando por parâmetro a imagem RGB.
+- Convertemos a imagem de RGB para HSI através do _(cv2.cvtColor)_, passando como parâmetro a imagem RGB e o comando de conversão. Sendo que temos que converter para o sistema de cores HSI para poder separar a cromaticidade (matiz e saturação) da luminância (intensidade).
+E separamos as bandas HSI _(cv2.split)_, passando por parâmetro a imagem RGB.
 OBS: Separamos as bandas para poder trabalhar apenas com a matiz e a saturação.
 
 ```
@@ -25,7 +25,7 @@ matiz_normalizada = t2.normalizar(matiz_original, t2.ESCALA_MATIZ, 30)
 saturacao_normalizada = t2.normalizar(saturacao_original, t2.ESCALA_SATURACAO, 32)
 ```
 
-- Unimos as bandas HSI novamente através (cv2.marge), passando por parâmetro as 3 bandas.
+- Unimos as bandas HSI novamente através _(cv2.marge)_, passando por parâmetro as 3 bandas.
  E voltamos a imagem de HSI para RGB
 
 ```
@@ -40,5 +40,3 @@ util.exibir_imagem("Trabalho 2 - Imagem Normalizada", imagem_normalizada_bgr)
 util.fechar_imagem("Trabalho 2 - Imagem Normalizada")
 util.fechar_imagens()
 ```
-
-![](C:\Users\campa\Desktop\Vitória PDI\img trab 2)
