@@ -11,6 +11,10 @@ E nele utilizaremos duas bibliotecas: Numpy, para trabalhar com Arrays; OpenCV (
 
 -----Prova-----
 
+- Começaremos definindo o filtro passa baixa, passando como parâmetro o tamanho do filtro, a frequência de corte e o valor da ordem do filtro.
+Posteriormente o definiremos o passa alto, utilizando o passa baixa, apenas alterando o seu retorno.
+
+```
 def filtro_passa_baixa_butterworth(tamanho, d0, n):
     w, h = tamanho[0], tamanho[1]
     (u, v) = np.meshgrid(range(h), range(w))
@@ -25,3 +29,10 @@ def filtro_passa_alta_butterworth(tamanho, d0, n):
     filtro = 1 - filtro
 
     return filtro
+```
+
+-----REFERÊNCIAS-----
+
+http://iris.sel.eesc.usp.br/sel5895/Aula%207%20-%20Processamento%20do%20Dominio%20da%20Frequencia.pdf
+http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_imgproc/py_transforms/py_fourier_transform/py_fourier_transform.html
+http://adessowiki.fee.unicamp.br/adesso/wiki/ia636-2009/lionisEX09/edit/
