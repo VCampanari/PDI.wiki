@@ -1,6 +1,9 @@
 Trabalho 1: Interpolação de Imagens
+
 Matéria: Processamento Digital de Imagens
+
 Prof. Franklin Cesar Flores
+
 Mestrado UEM
 
 Este trabalho tem como objetivo realizar a interpolação de imagens. Ou seja, vamos alterar a resolução da imagem, reduzi-la e aumenta-la, a partir da criação de pixels em cima dos pixels já existentes na imagem original.
