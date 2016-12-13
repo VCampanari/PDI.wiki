@@ -7,7 +7,7 @@ Esta questão tem como objetivo aplicar a Transformada de Fourier no domínio da
 
 Este trabalho foi dividido em duas partes: prova e prova_teste
 
-E nele utilizaremos duas bibliotecas: Numpy, para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens, Matplotlib, para trabalhar com a exibição de imagens e com o Trabalho3, para aplicar o threshold.
+E nele utilizaremos as bibliotecas: Numpy, para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens, Matplotlib, para trabalhar com a exibição de imagens e com o Trabalho3, para aplicar o threshold.
 
 -----Prova-----
 
