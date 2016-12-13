@@ -7,7 +7,7 @@ Este trabalho tem como objetivo implementar na 1º parte o método OTSU, onde pa
 
 Este trabalho foi dividido em duas partes: trabalho3 e trabalho3_teste
 
-E nele utilizaremos duas bibliotecas: Numpy, para para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens e Matplotlib, para trabalhar com a exibição de imagens.
+E nele utilizaremos as bibliotecas: Numpy, para para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens e Matplotlib, para trabalhar com a exibição de imagens.
 
 -----Trabalho3-----
 
