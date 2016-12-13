@@ -7,7 +7,7 @@ Este trabalho tem como objetivo aplicar o método Chorma Subsampling. Este méto
 
 Este trabalho foi dividido em duas partes: trabalho2 e trabalho2_teste
 
-E nele utilizaremos duas bibliotecas: Numpy, para para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens e Util, com as operações para exibir imagens.
+E nele utilizaremos as bibliotecas: Numpy, para para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens e Util, com as operações para exibir imagens.
 
 -----Trabalho2-----
 
