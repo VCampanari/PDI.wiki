@@ -4,7 +4,7 @@ Prof. Franklin Cesar Flores
 O util.py foi criado para servir como biblioteca base para os demais trabalhos da matéria.
 Seu objetivo é evitar a repetição de códigos ao exibir o resultado dos códigos.
 
-- A util.py exibi as imagens (cv2.imshow), ajustando a janela (resizeWindow) em suas dimensões (imagem.shape), e se necessário aguardar um tempo durante a exibição (time.sleep).
+- A util.py exibi as imagens _(cv2.imshow)_, ajustando a janela _(resizeWindow)_ em suas dimensões _(imagem.shape)_, e se necessário aguardar um tempo durante a exibição _(time.sleep)_.
 
 ```python
 def exibir_imagem(nome, imagem, duracao=0):
