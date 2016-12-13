@@ -12,7 +12,6 @@ def exibir_imagem(nome, imagem, duracao=0):
     cv2.resizeWindow(nome, imagem.shape[1], imagem.shape[0])
     cv2.imshow(nome, imagem)
 
-    # Aguardar
     if duracao:
         cv2.waitKey(5)
         time.sleep(duracao)
