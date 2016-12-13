@@ -14,7 +14,7 @@ E nele utilizaremos duas bibliotecas: Numpy, para para trabalhar com Arrays; Ope
 
 - No trabalho1 definimos a função que irá reduzir a resolução da imagem.
 A função amost_down está passando dois parâmetros, o primeiro é o array (a imagem de entrada) e o segundo é o número de pixels (tanto no eixo y como no x) que removeremos.
-A saída desta função é o array com os pixels removidos. Sendo que isto é possível devido a remoção realizada de duas em duas linhas e de duas em duas colunas ([::n, ::n]).
+A saída desta função é o array com os pixels removidos. Sendo que isto é possível devido a remoção realizada de duas em duas linhas e de duas em duas colunas _([::n, ::n])_.
 OBS: Este processo de reduzir a resolução da imagem através dos pixels e seus vizinhos é chamado de quantização.
 
 ```
