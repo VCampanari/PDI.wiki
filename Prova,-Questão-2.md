@@ -36,13 +36,19 @@ Estamos realizando a abertura para poder utiliza-la na aplicação do top-hat.
 abertura = mm.grey_opening(imagem, structure=elemento_estruturante)
 ```
 
-# Realizando o Top-Hat
+- Realizando o Top-Hat
+```
 tophat = imagem - abertura
+```
 
-# Aplicando o threshold na imagem final
+- Por fim, aplicando o threshold na imagem após ter sido aplicado o Top-Hat
+
+```
 retorno, opening_th = cv2.threshold(tophat, 30, 255, cv2.THRESH_OTSU)
+```
+- Para exibir a imagem em uma formatação especial foi utilizado o plt.subplot.
 
-# Exibindo resultados
+```
 plt.subplot(2, 3, 1), plt.imshow(imagem, cmap='gray')
 plt.title('Imagem Original'), plt.xticks([]), plt.yticks([])
 plt.subplot(2, 3, 2), plt.imshow(imagem_threshold, cmap='gray')
@@ -53,5 +59,5 @@ plt.subplot(2, 3, 5), plt.imshow(tophat, cmap='gray')
 plt.title('Imagem TopHat'), plt.xticks([]), plt.yticks([])
 plt.subplot(2, 3, 6), plt.imshow(opening_th, cmap='gray')
 plt.title('Imagem Final'), plt.xticks([]), plt.yticks([])
-
 plt.show()
+```
