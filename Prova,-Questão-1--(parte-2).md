@@ -18,16 +18,30 @@ for n in range(1, max):
     espectro_fourier = 20 * np.log(np.abs(componente_dc))
 ```
 
-- Deixaremos a mascara (filtro) a ser aplicado do mesmo tamanho da imagem. E nesta mesma linha de código passaremos o valor do 
+- Deixaremos a mascara (filtro) a ser aplicado do mesmo tamanho da imagem. E nesta mesma linha de código passaremos o valor para n.
+
+```
     mascara = p.filtro_passa_alta_butterworth((imagem.shape[1], imagem.shape[0]), 50, n)
     componente_dc = mascara * componente_dc
+```
+- Voltaremos o componente dc e aplicaremos a transformada inversa de Fourier
 
+```
     retorno_componente_dc = np.fft.ifftshift(componente_dc)
     inversa_fourier = np.fft.ifft2(retorno_componente_dc)
     inversa_fourier = np.abs(inversa_fourier)
+```
 
+- Por fim, aplicaremos o thresholde obteremos a imagem final.
+
+```
     imagem_final = t3.aplicar_threshold(inversa_fourier, 1)
+```
 
+- Para exibir a imagem em uma formatação especial foi utilizado o plt.subplot.
+Assim será utilizado o for para exibir um número X de vezes, determinado pela variável max, valores diferentes do filtro e do threshold. Com essa repetição, pudemos enxergar diferentes resultados, onde ao aumentar o valor do filtro e do threshold em 4 vezes, alcançamos resultados melhores.
+
+```
     plt.subplot(max, 5, (n-1)*5+1), plt.imshow(imagem, cmap='gray')
     plt.title("Imagem de entrada N:{}".format(n)), plt.xticks([]), plt.yticks([])
     plt.subplot(max, 5, (n-1)*5+2), plt.imshow(espectro_fourier, cmap='gray')
@@ -38,5 +52,5 @@ for n in range(1, max):
     plt.title('Imagem com filtro'), plt.xticks([]), plt.yticks([])
     plt.subplot(max, 5, (n-1)*5+5), plt.imshow(imagem_final, cmap='gray')
     plt.title('Imagem final'), plt.xticks([]), plt.yticks([])
-
 plt.show()
+```
