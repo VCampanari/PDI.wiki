@@ -7,7 +7,7 @@ Este trabalho tem como objetivo realizar a interpolação de imagens. Ou seja, v
 
 Este trabalho foi dividido em duas partes: trabalho1 e trabalho1_teste
 
-E nele utilizaremos duas bibliotecas: Numpy, para para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens e Util, com as operações para exibir imagens.
+E nele utilizaremos as bibliotecas: Numpy, para para trabalhar com Arrays; OpenCV (cv2), para trabalhar com a manipulação, processamento, de imagens e Util, com as operações para exibir imagens.
 
 
 -----Trabalho1-----
