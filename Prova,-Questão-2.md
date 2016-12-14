@@ -62,6 +62,10 @@ plt.title('Imagem Final'), plt.xticks([]), plt.yticks([])
 plt.show()
 ```
 
+-----RESULTADO-----
+
+![](https://github.com/VCampanari/PDI/blob/master/Prova/arroz_resultado.JPG)
+
 -----REFERÊNCIAS-----
 
 http://docs.opencv.org/2.4/modules/imgproc/doc/filtering.html?highlight=morphologyex#Ptr<FilterEngine>%20createLinearFilter(int%20srcType,%20int%20dstType,%20InputArray%20kernel,%20Point%20_anchor,%20double%20delta,%20int%20rowBorderType,%20int%20columnBorderType,%20const%20Scalar&%20borderValue)
