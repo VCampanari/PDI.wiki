@@ -31,3 +31,7 @@ for i in reversed(range(1, altura)):
 util.fechar_imagem("Trabalho 1 - Aumentando Resolução")
 util.fechar_imagens()
 ```
+
+-----RESULTADO-----
+
+![](https://github.com/VCampanari/PDI/blob/master/Trabalho1/01.jpg)
