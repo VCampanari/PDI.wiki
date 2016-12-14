@@ -61,3 +61,9 @@ plt.subplot(2, 3, 6), plt.imshow(opening_th, cmap='gray')
 plt.title('Imagem Final'), plt.xticks([]), plt.yticks([])
 plt.show()
 ```
+
+-----REFERÊNCIAS-----
+
+http://docs.opencv.org/2.4/modules/imgproc/doc/filtering.html?highlight=morphologyex#Ptr<FilterEngine>%20createLinearFilter(int%20srcType,%20int%20dstType,%20InputArray%20kernel,%20Point%20_anchor,%20double%20delta,%20int%20rowBorderType,%20int%20columnBorderType,%20const%20Scalar&%20borderValue)
+http://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html
+https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.ndimage.black_tophat.html#scipy.ndimage.black_tophat
