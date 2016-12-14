@@ -40,3 +40,11 @@ util.exibir_imagem("Trabalho 2 - Imagem Normalizada", imagem_normalizada_bgr)
 util.fechar_imagem("Trabalho 2 - Imagem Normalizada")
 util.fechar_imagens()
 ```
+
+-----RESULTADOS-----
+
+![Imagem original](https://github.com/VCampanari/PDI/blob/master/Trabalho2/imagem_original.JPG)
+
+![Imagem normalizada 30x32](https://github.com/VCampanari/PDI/blob/master/Trabalho2/imagem_normalizada_30%2C32.JPG)
+
+![Imagem normalizada 10x18](https://github.com/VCampanari/PDI/blob/master/Trabalho2/imagem_normalizada_10%2C18.JPG)
