@@ -54,3 +54,7 @@ E será utilizado o for para exibir X número de vezes, determinado pela variáv
     plt.title('Imagem final'), plt.xticks([]), plt.yticks([])
 plt.show()
 ```
+
+-----RESULTADO-----
+
+![](https://github.com/VCampanari/PDI/blob/master/Prova/digital_resultado.JPG)
