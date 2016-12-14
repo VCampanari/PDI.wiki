@@ -35,3 +35,7 @@ plt.subplot(1, 3, 3), plt.imshow(imagem_corrigida, cmap='gray')
 plt.title("Trabalho 3 - Imagem Corrigida"), plt.xticks([]), plt.yticks([])
 plt.show()
 ```
+
+-----RESULTADO-----
+
+![](https://github.com/VCampanari/PDI/blob/master/Trabalho3/mesquisa_resultado.JPG)
