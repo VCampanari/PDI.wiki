@@ -34,4 +34,4 @@ util.fechar_imagens()
 
 -----RESULTADO-----
 
-![](https://github.com/VCampanari/PDI/blob/master/Trabalho1/01.jpg)
+![](https://github.com/VCampanari/PDI/blob/master/Trabalho1/trabalho1.gif)
