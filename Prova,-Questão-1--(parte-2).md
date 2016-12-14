@@ -39,7 +39,7 @@ for n in range(1, max):
 ```
 
 - Para exibir a imagem em uma formatação especial foi utilizado o plt.subplot.
-Assim será utilizado o for para exibir um número X de vezes, determinado pela variável max, valores diferentes do filtro e do threshold. Com essa repetição, pudemos enxergar diferentes resultados, onde ao aumentar o valor do filtro e do threshold em 4 vezes, alcançamos resultados melhores.
+E será utilizado o for para exibir X número de vezes, determinado pela variável max, valores diferentes do filtro e do threshold. Com essa repetição, pudemos enxergar diferentes resultados, onde ao aumentar o valor do filtro e do threshold em 4 vezes, alcançamos resultados melhores.
 
 ```
     plt.subplot(max, 5, (n-1)*5+1), plt.imshow(imagem, cmap='gray')
