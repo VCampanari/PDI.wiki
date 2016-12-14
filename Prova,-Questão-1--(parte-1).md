@@ -15,14 +15,14 @@ E nele utilizaremos as bibliotecas: Numpy, para trabalhar com Arrays; OpenCV (cv
 
 ```
 def filtro_passa_baixa_butterworth(tamanho, d0, n):
-    w, h = tamanho[0], tamanho[1]
-    (u, v) = np.meshgrid(range(h), range(w))
-    d = np.sqrt((u - h / 2) ** 2 + (v - w / 2) ** 2)
+    largura, altura = tamanho[0], tamanho[1]
+    (u, v) = np.meshgrid(range(altura), range(largura))
+    d = np.sqrt((u - altura / 2) ** 2 + (v - largura / 2) ** 2)
 
     return 1 / (1 + d / d0 ** 2 * n)
 ```
 
-- Posteriormente o definiremos o passa alto, utilizando o passa baixa, apenas alterando o seu retorno.
+- Posteriormente o definiremos o filtro passa alta sendo o inverso do passa-baixa. Para pegar o filtro inverso fazemos 1 - filtro.
 
 ```
 def filtro_passa_alta_butterworth(tamanho, d0, n):
