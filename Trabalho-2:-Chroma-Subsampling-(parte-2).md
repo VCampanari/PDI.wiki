@@ -43,8 +43,11 @@ util.fechar_imagens()
 
 -----RESULTADOS-----
 
+Imagem original:
 ![Imagem original](https://github.com/VCampanari/PDI/blob/master/Trabalho2/imagem_original.JPG)
 
+Imagem normalizada 30x32:
 ![Imagem normalizada 30x32](https://github.com/VCampanari/PDI/blob/master/Trabalho2/imagem_normalizada_30%2C32.JPG)
 
+Imagem normalizada 10x18:
 ![Imagem normalizada 10x18](https://github.com/VCampanari/PDI/blob/master/Trabalho2/imagem_normalizada_10%2C18.JPG)
